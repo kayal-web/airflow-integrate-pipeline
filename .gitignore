@@ -1,0 +1,30 @@
+# Airflow runtime
+airflow.cfg
+airflow.db
+airflow-webserver.pid
+airflow/
+
+# Logs
+logs/
+
+# Python
+__pycache__/
+*.pyc
+*.pkl
+
+# Temp / processed data
+clean/
+processed/
+raw/
+schema_check
+harmonize
+load
+pro/
+
+# OS
+.DS_Store
+
+
+generic_schema_evolution_dag.py
+webserver_config.py
+
