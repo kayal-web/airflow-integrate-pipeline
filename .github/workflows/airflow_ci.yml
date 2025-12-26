@@ -1,0 +1,34 @@
+name: Airflow DAG CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  airflow-ci:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v3
+
+      - name: Setup Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.10'
+
+      - name: Install dependencies
+        run: |
+          pip install apache-airflow==2.7.3 pandas
+
+      - name: Validate DAG import
+        run: |
+          python -c "
+          import sys
+          sys.path.append('dags')
+          import integrate_dag
+          print('DAG imported successfully')
+          "
+
