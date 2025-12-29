@@ -191,3 +191,5 @@ Changing /root/airflow_project/logs/dag_id=integrate_pipeline/run_id=scheduled__
 [[34m2025-12-29T14:30:40.218+0530[0m] {[34mscheduler_job_runner.py:[0m1598} INFO[0m - Adopting or resetting orphaned tasks for active dag runs[0m
 [[34m2025-12-29T14:35:40.442+0530[0m] {[34mscheduler_job_runner.py:[0m1598} INFO[0m - Adopting or resetting orphaned tasks for active dag runs[0m
 [[34m2025-12-29T14:40:41.261+0530[0m] {[34mscheduler_job_runner.py:[0m1598} INFO[0m - Adopting or resetting orphaned tasks for active dag runs[0m
+[[34m2025-12-29T14:45:41.461+0530[0m] {[34mscheduler_job_runner.py:[0m1598} INFO[0m - Adopting or resetting orphaned tasks for active dag runs[0m
+[[34m2025-12-29T14:50:42.481+0530[0m] {[34mscheduler_job_runner.py:[0m1598} INFO[0m - Adopting or resetting orphaned tasks for active dag runs[0m
