@@ -32,8 +32,4 @@ jobs:
           print('DAG imported successfully')
           "
 
-      - name: Deploy DAG locally (CD)
-        run: |
-          cp dags/integrate_dag.py /root/airflow_project/dags/
-          echo "DAG deployed to Airflow folder"
-
+     
