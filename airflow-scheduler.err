@@ -1,0 +1,12 @@
+[2025-12-29 12:00:34 +0530] [12322] [INFO] Starting gunicorn 21.2.0
+[2025-12-29 12:00:34 +0530] [12322] [ERROR] Connection in use: ('::', 8793)
+[2025-12-29 12:00:34 +0530] [12322] [ERROR] Retrying in 1 second.
+[2025-12-29 12:00:35 +0530] [12322] [ERROR] Connection in use: ('::', 8793)
+[2025-12-29 12:00:35 +0530] [12322] [ERROR] Retrying in 1 second.
+[2025-12-29 12:00:36 +0530] [12322] [ERROR] Connection in use: ('::', 8793)
+[2025-12-29 12:00:36 +0530] [12322] [ERROR] Retrying in 1 second.
+[2025-12-29 12:00:37 +0530] [12322] [ERROR] Connection in use: ('::', 8793)
+[2025-12-29 12:00:37 +0530] [12322] [ERROR] Retrying in 1 second.
+[2025-12-29 12:00:38 +0530] [12322] [ERROR] Connection in use: ('::', 8793)
+[2025-12-29 12:00:38 +0530] [12322] [ERROR] Retrying in 1 second.
+[2025-12-29 12:00:39 +0530] [12322] [ERROR] Can't connect to ('::', 8793)

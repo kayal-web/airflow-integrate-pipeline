@@ -1,4 +1,4 @@
-name: Airflow DAG CI
+name: Airflow DAG CI/CD
 
 on:
   push:
@@ -7,7 +7,7 @@ on:
     branches: [ main ]
 
 jobs:
-  airflow-ci:
+  airflow-ci-cd:
     runs-on: ubuntu-latest
 
     steps:
@@ -23,7 +23,7 @@ jobs:
         run: |
           pip install apache-airflow==2.7.3 pandas
 
-      - name: Validate DAG import
+      - name: Validate DAG import (CI)
         run: |
           python -c "
           import sys
@@ -31,4 +31,9 @@ jobs:
           import integrate_dag
           print('DAG imported successfully')
           "
+
+      - name: Deploy DAG locally (CD)
+        run: |
+          cp dags/integrate_dag.py /root/airflow_project/dags/
+          echo "DAG deployed to Airflow folder"
 

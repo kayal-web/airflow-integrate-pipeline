@@ -1,0 +1,122 @@
+2025-12-29 12:00:34,218 INFO - Starting the scheduler
+2025-12-29 12:00:34,219 INFO - Processing each file at most -1 times
+2025-12-29 12:00:34,225 INFO - Launched DagFileProcessorManager with pid: 12323
+2025-12-29 12:00:34,227 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-12-29 12:00:34,231 INFO - Configured default timezone Timezone('UTC')
+2025-12-29 12:05:34,531 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-12-29 12:10:34,704 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-12-29 12:15:34,885 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-12-29 12:20:35,056 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-12-29 12:25:35,325 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-12-29 12:30:03,858 INFO - 1 tasks up for execution:
+	<TaskInstance: integrate_pipeline.harmonize_and_clean scheduled__2025-12-29T06:30:00+00:00 [scheduled]>
+2025-12-29 12:30:03,858 INFO - DAG integrate_pipeline has 0/16 running and queued tasks
+2025-12-29 12:30:03,859 INFO - Setting the following tasks to queued state:
+	<TaskInstance: integrate_pipeline.harmonize_and_clean scheduled__2025-12-29T06:30:00+00:00 [scheduled]>
+2025-12-29 12:30:03,860 WARNING - cannot record scheduled_duration for task harmonize_and_clean because previous state change time has not been saved
+2025-12-29 12:30:03,861 INFO - Sending TaskInstanceKey(dag_id='integrate_pipeline', task_id='harmonize_and_clean', run_id='scheduled__2025-12-29T06:30:00+00:00', try_number=1, map_index=-1) to executor with priority 1 and queue default
+2025-12-29 12:30:03,861 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'integrate_pipeline', 'harmonize_and_clean', 'scheduled__2025-12-29T06:30:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/integrate_dag.py']
+2025-12-29 12:30:03,867 INFO - Executing command: ['airflow', 'tasks', 'run', 'integrate_pipeline', 'harmonize_and_clean', 'scheduled__2025-12-29T06:30:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/integrate_dag.py']
+2025-12-29 12:30:09,505 INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='integrate_pipeline', task_id='harmonize_and_clean', run_id='scheduled__2025-12-29T06:30:00+00:00', try_number=1, map_index=-1)
+2025-12-29 12:30:09,511 INFO - TaskInstance Finished: dag_id=integrate_pipeline, task_id=harmonize_and_clean, run_id=scheduled__2025-12-29T06:30:00+00:00, map_index=-1, run_start_date=2025-12-29 07:00:05.576465+00:00, run_end_date=2025-12-29 07:00:05.782209+00:00, run_duration=0.205744, state=failed, executor_state=success, try_number=1, max_tries=0, job_id=584, pool=default_pool, queue=default, priority_weight=1, operator=PythonOperator, queued_dttm=2025-12-29 07:00:03.859566+00:00, queued_by_job_id=582, pid=19098
+2025-12-29 12:30:09,663 ERROR - Marking run <DagRun integrate_pipeline @ 2025-12-29 06:30:00+00:00: scheduled__2025-12-29T06:30:00+00:00, state:running, queued_at: 2025-12-29 07:00:01.782298+00:00. externally triggered: False> failed
+2025-12-29 12:30:09,664 INFO - DagRun Finished: dag_id=integrate_pipeline, execution_date=2025-12-29 06:30:00+00:00, run_id=scheduled__2025-12-29T06:30:00+00:00, run_start_date=2025-12-29 07:00:01.802451+00:00, run_end_date=2025-12-29 07:00:09.663597+00:00, run_duration=7.861146, state=failed, external_trigger=False, run_type=scheduled, data_interval_start=2025-12-29 06:30:00+00:00, data_interval_end=2025-12-29 07:00:00+00:00, dag_hash=761c596e0cbc8a9ca7395bb3838df86e
+2025-12-29 12:30:09,670 INFO - Setting next_dagrun for integrate_pipeline to 2025-12-29T07:00:00+00:00, run_after=2025-12-29T07:30:00+00:00
+2025-12-29 12:30:35,596 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-12-29 12:35:35,627 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-12-29 12:40:35,808 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-12-29 12:45:35,986 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-12-29 12:50:36,161 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-12-29 12:55:36,330 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-12-29 13:00:04,468 INFO - 1 tasks up for execution:
+	<TaskInstance: integrate_pipeline.harmonize_and_clean scheduled__2025-12-29T07:00:00+00:00 [scheduled]>
+2025-12-29 13:00:04,469 INFO - DAG integrate_pipeline has 0/16 running and queued tasks
+2025-12-29 13:00:04,469 INFO - Setting the following tasks to queued state:
+	<TaskInstance: integrate_pipeline.harmonize_and_clean scheduled__2025-12-29T07:00:00+00:00 [scheduled]>
+2025-12-29 13:00:04,470 WARNING - cannot record scheduled_duration for task harmonize_and_clean because previous state change time has not been saved
+2025-12-29 13:00:04,471 INFO - Sending TaskInstanceKey(dag_id='integrate_pipeline', task_id='harmonize_and_clean', run_id='scheduled__2025-12-29T07:00:00+00:00', try_number=1, map_index=-1) to executor with priority 1 and queue default
+2025-12-29 13:00:04,472 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'integrate_pipeline', 'harmonize_and_clean', 'scheduled__2025-12-29T07:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/integrate_dag.py']
+2025-12-29 13:00:04,477 INFO - Executing command: ['airflow', 'tasks', 'run', 'integrate_pipeline', 'harmonize_and_clean', 'scheduled__2025-12-29T07:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/integrate_dag.py']
+2025-12-29 13:00:09,999 INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='integrate_pipeline', task_id='harmonize_and_clean', run_id='scheduled__2025-12-29T07:00:00+00:00', try_number=1, map_index=-1)
+2025-12-29 13:00:10,003 INFO - TaskInstance Finished: dag_id=integrate_pipeline, task_id=harmonize_and_clean, run_id=scheduled__2025-12-29T07:00:00+00:00, map_index=-1, run_start_date=2025-12-29 07:30:06.371504+00:00, run_end_date=2025-12-29 07:30:06.600690+00:00, run_duration=0.229186, state=failed, executor_state=success, try_number=1, max_tries=0, job_id=586, pool=default_pool, queue=default, priority_weight=1, operator=PythonOperator, queued_dttm=2025-12-29 07:30:04.469990+00:00, queued_by_job_id=582, pid=25892
+2025-12-29 13:00:10,656 ERROR - Marking run <DagRun integrate_pipeline @ 2025-12-29 07:00:00+00:00: scheduled__2025-12-29T07:00:00+00:00, state:running, queued_at: 2025-12-29 07:30:01.666062+00:00. externally triggered: False> failed
+2025-12-29 13:00:10,657 INFO - DagRun Finished: dag_id=integrate_pipeline, execution_date=2025-12-29 07:00:00+00:00, run_id=scheduled__2025-12-29T07:00:00+00:00, run_start_date=2025-12-29 07:30:01.690088+00:00, run_end_date=2025-12-29 07:30:10.656714+00:00, run_duration=8.966626, state=failed, external_trigger=False, run_type=scheduled, data_interval_start=2025-12-29 07:00:00+00:00, data_interval_end=2025-12-29 07:30:00+00:00, dag_hash=761c596e0cbc8a9ca7395bb3838df86e
+2025-12-29 13:00:10,663 INFO - Setting next_dagrun for integrate_pipeline to 2025-12-29T07:30:00+00:00, run_after=2025-12-29T08:00:00+00:00
+2025-12-29 13:00:36,505 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-12-29 13:05:36,570 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-12-29 13:10:36,776 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-12-29 13:15:36,944 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-12-29 13:20:37,124 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-12-29 13:25:37,307 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-12-29 13:30:01,215 INFO - Setting next_dagrun for integrate_pipeline to 2025-12-29T08:00:00+00:00, run_after=2025-12-29T08:30:00+00:00
+2025-12-29 13:30:01,255 INFO - 1 tasks up for execution:
+	<TaskInstance: integrate_pipeline.extract_and_concat scheduled__2025-12-29T07:30:00+00:00 [scheduled]>
+2025-12-29 13:30:01,255 INFO - DAG integrate_pipeline has 0/16 running and queued tasks
+2025-12-29 13:30:01,255 INFO - Setting the following tasks to queued state:
+	<TaskInstance: integrate_pipeline.extract_and_concat scheduled__2025-12-29T07:30:00+00:00 [scheduled]>
+2025-12-29 13:30:01,256 WARNING - cannot record scheduled_duration for task extract_and_concat because previous state change time has not been saved
+2025-12-29 13:30:01,257 INFO - Sending TaskInstanceKey(dag_id='integrate_pipeline', task_id='extract_and_concat', run_id='scheduled__2025-12-29T07:30:00+00:00', try_number=1, map_index=-1) to executor with priority 2 and queue default
+2025-12-29 13:30:01,257 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'integrate_pipeline', 'extract_and_concat', 'scheduled__2025-12-29T07:30:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/integrate_dag.py']
+2025-12-29 13:30:01,263 INFO - Executing command: ['airflow', 'tasks', 'run', 'integrate_pipeline', 'extract_and_concat', 'scheduled__2025-12-29T07:30:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/integrate_dag.py']
+2025-12-29 13:30:03,400 INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='integrate_pipeline', task_id='extract_and_concat', run_id='scheduled__2025-12-29T07:30:00+00:00', try_number=1, map_index=-1)
+2025-12-29 13:30:03,404 INFO - TaskInstance Finished: dag_id=integrate_pipeline, task_id=extract_and_concat, run_id=scheduled__2025-12-29T07:30:00+00:00, map_index=-1, run_start_date=2025-12-29 08:00:02.839913+00:00, run_end_date=2025-12-29 08:00:02.998415+00:00, run_duration=0.158502, state=success, executor_state=success, try_number=1, max_tries=0, job_id=587, pool=default_pool, queue=default, priority_weight=2, operator=PythonOperator, queued_dttm=2025-12-29 08:00:01.255861+00:00, queued_by_job_id=582, pid=445
+2025-12-29 13:30:03,707 INFO - 1 tasks up for execution:
+	<TaskInstance: integrate_pipeline.harmonize_and_clean scheduled__2025-12-29T07:30:00+00:00 [scheduled]>
+2025-12-29 13:30:03,708 INFO - DAG integrate_pipeline has 0/16 running and queued tasks
+2025-12-29 13:30:03,708 INFO - Setting the following tasks to queued state:
+	<TaskInstance: integrate_pipeline.harmonize_and_clean scheduled__2025-12-29T07:30:00+00:00 [scheduled]>
+2025-12-29 13:30:03,713 WARNING - cannot record scheduled_duration for task harmonize_and_clean because previous state change time has not been saved
+2025-12-29 13:30:03,714 INFO - Sending TaskInstanceKey(dag_id='integrate_pipeline', task_id='harmonize_and_clean', run_id='scheduled__2025-12-29T07:30:00+00:00', try_number=1, map_index=-1) to executor with priority 1 and queue default
+2025-12-29 13:30:03,714 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'integrate_pipeline', 'harmonize_and_clean', 'scheduled__2025-12-29T07:30:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/integrate_dag.py']
+2025-12-29 13:30:03,719 INFO - Executing command: ['airflow', 'tasks', 'run', 'integrate_pipeline', 'harmonize_and_clean', 'scheduled__2025-12-29T07:30:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/integrate_dag.py']
+2025-12-29 13:30:08,829 INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='integrate_pipeline', task_id='harmonize_and_clean', run_id='scheduled__2025-12-29T07:30:00+00:00', try_number=1, map_index=-1)
+2025-12-29 13:30:08,832 INFO - TaskInstance Finished: dag_id=integrate_pipeline, task_id=harmonize_and_clean, run_id=scheduled__2025-12-29T07:30:00+00:00, map_index=-1, run_start_date=2025-12-29 08:00:05.274928+00:00, run_end_date=2025-12-29 08:00:05.481771+00:00, run_duration=0.206843, state=failed, executor_state=success, try_number=1, max_tries=0, job_id=588, pool=default_pool, queue=default, priority_weight=1, operator=PythonOperator, queued_dttm=2025-12-29 08:00:03.712899+00:00, queued_by_job_id=582, pid=465
+2025-12-29 13:30:37,344 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-12-29 13:35:37,527 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-12-29 13:40:37,680 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-12-29 13:45:37,866 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-12-29 13:50:38,055 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-12-29 13:55:38,234 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-12-29 14:00:01,312 INFO - Setting next_dagrun for integrate_pipeline to 2025-12-29T08:30:00+00:00, run_after=2025-12-29T09:00:00+00:00
+2025-12-29 14:00:01,356 INFO - 1 tasks up for execution:
+	<TaskInstance: integrate_pipeline.extract_and_concat scheduled__2025-12-29T08:00:00+00:00 [scheduled]>
+2025-12-29 14:00:01,356 INFO - DAG integrate_pipeline has 0/16 running and queued tasks
+2025-12-29 14:00:01,356 INFO - Setting the following tasks to queued state:
+	<TaskInstance: integrate_pipeline.extract_and_concat scheduled__2025-12-29T08:00:00+00:00 [scheduled]>
+2025-12-29 14:00:01,358 WARNING - cannot record scheduled_duration for task extract_and_concat because previous state change time has not been saved
+2025-12-29 14:00:01,359 INFO - Sending TaskInstanceKey(dag_id='integrate_pipeline', task_id='extract_and_concat', run_id='scheduled__2025-12-29T08:00:00+00:00', try_number=1, map_index=-1) to executor with priority 2 and queue default
+2025-12-29 14:00:01,359 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'integrate_pipeline', 'extract_and_concat', 'scheduled__2025-12-29T08:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/integrate_dag.py']
+2025-12-29 14:00:01,366 INFO - Executing command: ['airflow', 'tasks', 'run', 'integrate_pipeline', 'extract_and_concat', 'scheduled__2025-12-29T08:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/integrate_dag.py']
+2025-12-29 14:00:03,499 INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='integrate_pipeline', task_id='extract_and_concat', run_id='scheduled__2025-12-29T08:00:00+00:00', try_number=1, map_index=-1)
+2025-12-29 14:00:03,502 INFO - TaskInstance Finished: dag_id=integrate_pipeline, task_id=extract_and_concat, run_id=scheduled__2025-12-29T08:00:00+00:00, map_index=-1, run_start_date=2025-12-29 08:30:02.966993+00:00, run_end_date=2025-12-29 08:30:03.122834+00:00, run_duration=0.155841, state=success, executor_state=success, try_number=1, max_tries=0, job_id=589, pool=default_pool, queue=default, priority_weight=2, operator=PythonOperator, queued_dttm=2025-12-29 08:30:01.357304+00:00, queued_by_job_id=582, pid=7597
+2025-12-29 14:00:03,646 INFO - 1 tasks up for execution:
+	<TaskInstance: integrate_pipeline.harmonize_and_clean scheduled__2025-12-29T08:00:00+00:00 [scheduled]>
+2025-12-29 14:00:03,646 INFO - DAG integrate_pipeline has 0/16 running and queued tasks
+2025-12-29 14:00:03,646 INFO - Setting the following tasks to queued state:
+	<TaskInstance: integrate_pipeline.harmonize_and_clean scheduled__2025-12-29T08:00:00+00:00 [scheduled]>
+2025-12-29 14:00:03,647 WARNING - cannot record scheduled_duration for task harmonize_and_clean because previous state change time has not been saved
+2025-12-29 14:00:03,647 INFO - Sending TaskInstanceKey(dag_id='integrate_pipeline', task_id='harmonize_and_clean', run_id='scheduled__2025-12-29T08:00:00+00:00', try_number=1, map_index=-1) to executor with priority 1 and queue default
+2025-12-29 14:00:03,647 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'integrate_pipeline', 'harmonize_and_clean', 'scheduled__2025-12-29T08:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/integrate_dag.py']
+2025-12-29 14:00:03,653 INFO - Executing command: ['airflow', 'tasks', 'run', 'integrate_pipeline', 'harmonize_and_clean', 'scheduled__2025-12-29T08:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/integrate_dag.py']
+2025-12-29 14:00:05,741 INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='integrate_pipeline', task_id='harmonize_and_clean', run_id='scheduled__2025-12-29T08:00:00+00:00', try_number=1, map_index=-1)
+2025-12-29 14:00:05,744 INFO - TaskInstance Finished: dag_id=integrate_pipeline, task_id=harmonize_and_clean, run_id=scheduled__2025-12-29T08:00:00+00:00, map_index=-1, run_start_date=2025-12-29 08:30:05.158957+00:00, run_end_date=2025-12-29 08:30:05.368831+00:00, run_duration=0.209874, state=success, executor_state=success, try_number=1, max_tries=0, job_id=590, pool=default_pool, queue=default, priority_weight=1, operator=PythonOperator, queued_dttm=2025-12-29 08:30:03.646889+00:00, queued_by_job_id=582, pid=7609
+2025-12-29 14:00:38,500 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-12-29 14:05:38,600 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-12-29 14:10:38,910 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-12-29 14:15:39,237 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-12-29 14:20:39,451 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-12-29 14:25:39,942 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-12-29 14:30:04,300 INFO - 1 tasks up for execution:
+	<TaskInstance: integrate_pipeline.harmonize_and_clean scheduled__2025-12-29T08:30:00+00:00 [scheduled]>
+2025-12-29 14:30:04,301 INFO - DAG integrate_pipeline has 0/16 running and queued tasks
+2025-12-29 14:30:04,301 INFO - Setting the following tasks to queued state:
+	<TaskInstance: integrate_pipeline.harmonize_and_clean scheduled__2025-12-29T08:30:00+00:00 [scheduled]>
+2025-12-29 14:30:04,303 WARNING - cannot record scheduled_duration for task harmonize_and_clean because previous state change time has not been saved
+2025-12-29 14:30:04,303 INFO - Sending TaskInstanceKey(dag_id='integrate_pipeline', task_id='harmonize_and_clean', run_id='scheduled__2025-12-29T08:30:00+00:00', try_number=1, map_index=-1) to executor with priority 1 and queue default
+2025-12-29 14:30:04,304 INFO - Adding to queue: ['airflow', 'tasks', 'run', 'integrate_pipeline', 'harmonize_and_clean', 'scheduled__2025-12-29T08:30:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/integrate_dag.py']
+2025-12-29 14:30:04,311 INFO - Executing command: ['airflow', 'tasks', 'run', 'integrate_pipeline', 'harmonize_and_clean', 'scheduled__2025-12-29T08:30:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/integrate_dag.py']
+2025-12-29 14:30:06,979 INFO - Received executor event with state success for task instance TaskInstanceKey(dag_id='integrate_pipeline', task_id='harmonize_and_clean', run_id='scheduled__2025-12-29T08:30:00+00:00', try_number=1, map_index=-1)
+2025-12-29 14:30:06,984 INFO - TaskInstance Finished: dag_id=integrate_pipeline, task_id=harmonize_and_clean, run_id=scheduled__2025-12-29T08:30:00+00:00, map_index=-1, run_start_date=2025-12-29 09:00:06.168661+00:00, run_end_date=2025-12-29 09:00:06.468110+00:00, run_duration=0.299449, state=success, executor_state=success, try_number=1, max_tries=0, job_id=592, pool=default_pool, queue=default, priority_weight=1, operator=PythonOperator, queued_dttm=2025-12-29 09:00:04.302036+00:00, queued_by_job_id=582, pid=14363
+2025-12-29 14:30:40,218 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-12-29 14:35:40,442 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-12-29 14:40:41,261 INFO - Adopting or resetting orphaned tasks for active dag runs

@@ -1,0 +1,193 @@
+[[34m2025-12-29T12:00:34.218+0530[0m] {[34mscheduler_job_runner.py:[0m798} INFO[0m - Starting the scheduler[0m
+[[34m2025-12-29T12:00:34.219+0530[0m] {[34mscheduler_job_runner.py:[0m805} INFO[0m - Processing each file at most -1 times[0m
+[[34m2025-12-29T12:00:34.225+0530[0m] {[34mmanager.py:[0m166} INFO[0m - Launched DagFileProcessorManager with pid: 12323[0m
+[[34m2025-12-29T12:00:34.227+0530[0m] {[34mscheduler_job_runner.py:[0m1598} INFO[0m - Adopting or resetting orphaned tasks for active dag runs[0m
+[[34m2025-12-29T12:00:34.231+0530[0m] {[34msettings.py:[0m59} INFO[0m - Configured default timezone Timezone('UTC')[0m
+[2025-12-29T12:00:34.254+0530] {manager.py:410} WARNING - Because we cannot use more than 1 thread (parsing_processes = 2) when using sqlite. So we set parallelism to 1.
+[[34m2025-12-29T12:05:34.531+0530[0m] {[34mscheduler_job_runner.py:[0m1598} INFO[0m - Adopting or resetting orphaned tasks for active dag runs[0m
+[[34m2025-12-29T12:10:34.704+0530[0m] {[34mscheduler_job_runner.py:[0m1598} INFO[0m - Adopting or resetting orphaned tasks for active dag runs[0m
+[[34m2025-12-29T12:15:34.885+0530[0m] {[34mscheduler_job_runner.py:[0m1598} INFO[0m - Adopting or resetting orphaned tasks for active dag runs[0m
+[[34m2025-12-29T12:20:35.056+0530[0m] {[34mscheduler_job_runner.py:[0m1598} INFO[0m - Adopting or resetting orphaned tasks for active dag runs[0m
+[[34m2025-12-29T12:25:35.325+0530[0m] {[34mscheduler_job_runner.py:[0m1598} INFO[0m - Adopting or resetting orphaned tasks for active dag runs[0m
+[[34m2025-12-29T12:30:03.858+0530[0m] {[34mscheduler_job_runner.py:[0m414} INFO[0m - 1 tasks up for execution:
+	<TaskInstance: integrate_pipeline.harmonize_and_clean scheduled__2025-12-29T06:30:00+00:00 [scheduled]>[0m
+[[34m2025-12-29T12:30:03.858+0530[0m] {[34mscheduler_job_runner.py:[0m477} INFO[0m - DAG integrate_pipeline has 0/16 running and queued tasks[0m
+[[34m2025-12-29T12:30:03.859+0530[0m] {[34mscheduler_job_runner.py:[0m593} INFO[0m - Setting the following tasks to queued state:
+	<TaskInstance: integrate_pipeline.harmonize_and_clean scheduled__2025-12-29T06:30:00+00:00 [scheduled]>[0m
+[[34m2025-12-29T12:30:03.860+0530[0m] {[34mtaskinstance.py:[0m1441} WARNING[0m - cannot record scheduled_duration for task harmonize_and_clean because previous state change time has not been saved[0m
+[[34m2025-12-29T12:30:03.861+0530[0m] {[34mscheduler_job_runner.py:[0m636} INFO[0m - Sending TaskInstanceKey(dag_id='integrate_pipeline', task_id='harmonize_and_clean', run_id='scheduled__2025-12-29T06:30:00+00:00', try_number=1, map_index=-1) to executor with priority 1 and queue default[0m
+[[34m2025-12-29T12:30:03.861+0530[0m] {[34mbase_executor.py:[0m144} INFO[0m - Adding to queue: ['airflow', 'tasks', 'run', 'integrate_pipeline', 'harmonize_and_clean', 'scheduled__2025-12-29T06:30:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/integrate_dag.py'][0m
+[[34m2025-12-29T12:30:03.867+0530[0m] {[34msequential_executor.py:[0m74} INFO[0m - Executing command: ['airflow', 'tasks', 'run', 'integrate_pipeline', 'harmonize_and_clean', 'scheduled__2025-12-29T06:30:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/integrate_dag.py'][0m
+[[34m2025-12-29T12:30:04.770+0530[0m] {[34mdagbag.py:[0m536} INFO[0m - Filling up the DagBag from /root/airflow_project/dags/integrate_dag.py[0m
+[[34m2025-12-29T12:30:05.211+0530[0m] {[34mexample_kubernetes_executor.py:[0m38} WARNING[0m - The example_kubernetes_executor example DAG requires the kubernetes provider. Please install it with: pip install apache-airflow[cncf.kubernetes][0m
+[[34m2025-12-29T12:30:05.368+0530[0m] {[34mexample_local_kubernetes_executor.py:[0m39} WARNING[0m - Could not import DAGs in example_local_kubernetes_executor.py[0m
+Traceback (most recent call last):
+  File "/root/airflow_project/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 37, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[[34m2025-12-29T12:30:05.369+0530[0m] {[34mexample_local_kubernetes_executor.py:[0m40} WARNING[0m - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes][0m
+Changing /root/airflow_project/logs/dag_id=integrate_pipeline/run_id=scheduled__2025-12-29T06:30:00+00:00/task_id=harmonize_and_clean permission to 509
+[[34m2025-12-29T12:30:05.529+0530[0m] {[34mtask_command.py:[0m416} INFO[0m - Running <TaskInstance: integrate_pipeline.harmonize_and_clean scheduled__2025-12-29T06:30:00+00:00 [queued]> on host DESKTOP-APEEPOD.localdomain[0m
+[[34m2025-12-29T12:30:09.505+0530[0m] {[34mscheduler_job_runner.py:[0m686} INFO[0m - Received executor event with state success for task instance TaskInstanceKey(dag_id='integrate_pipeline', task_id='harmonize_and_clean', run_id='scheduled__2025-12-29T06:30:00+00:00', try_number=1, map_index=-1)[0m
+[[34m2025-12-29T12:30:09.511+0530[0m] {[34mscheduler_job_runner.py:[0m723} INFO[0m - TaskInstance Finished: dag_id=integrate_pipeline, task_id=harmonize_and_clean, run_id=scheduled__2025-12-29T06:30:00+00:00, map_index=-1, run_start_date=2025-12-29 07:00:05.576465+00:00, run_end_date=2025-12-29 07:00:05.782209+00:00, run_duration=0.205744, state=failed, executor_state=success, try_number=1, max_tries=0, job_id=584, pool=default_pool, queue=default, priority_weight=1, operator=PythonOperator, queued_dttm=2025-12-29 07:00:03.859566+00:00, queued_by_job_id=582, pid=19098[0m
+[[34m2025-12-29T12:30:09.663+0530[0m] {[34mdagrun.py:[0m632} ERROR[0m - Marking run <DagRun integrate_pipeline @ 2025-12-29 06:30:00+00:00: scheduled__2025-12-29T06:30:00+00:00, state:running, queued_at: 2025-12-29 07:00:01.782298+00:00. externally triggered: False> failed[0m
+[[34m2025-12-29T12:30:09.664+0530[0m] {[34mdagrun.py:[0m704} INFO[0m - DagRun Finished: dag_id=integrate_pipeline, execution_date=2025-12-29 06:30:00+00:00, run_id=scheduled__2025-12-29T06:30:00+00:00, run_start_date=2025-12-29 07:00:01.802451+00:00, run_end_date=2025-12-29 07:00:09.663597+00:00, run_duration=7.861146, state=failed, external_trigger=False, run_type=scheduled, data_interval_start=2025-12-29 06:30:00+00:00, data_interval_end=2025-12-29 07:00:00+00:00, dag_hash=761c596e0cbc8a9ca7395bb3838df86e[0m
+[[34m2025-12-29T12:30:09.670+0530[0m] {[34mdag.py:[0m3722} INFO[0m - Setting next_dagrun for integrate_pipeline to 2025-12-29T07:00:00+00:00, run_after=2025-12-29T07:30:00+00:00[0m
+[[34m2025-12-29T12:30:35.596+0530[0m] {[34mscheduler_job_runner.py:[0m1598} INFO[0m - Adopting or resetting orphaned tasks for active dag runs[0m
+[[34m2025-12-29T12:35:35.627+0530[0m] {[34mscheduler_job_runner.py:[0m1598} INFO[0m - Adopting or resetting orphaned tasks for active dag runs[0m
+[[34m2025-12-29T12:40:35.808+0530[0m] {[34mscheduler_job_runner.py:[0m1598} INFO[0m - Adopting or resetting orphaned tasks for active dag runs[0m
+[[34m2025-12-29T12:45:35.986+0530[0m] {[34mscheduler_job_runner.py:[0m1598} INFO[0m - Adopting or resetting orphaned tasks for active dag runs[0m
+[[34m2025-12-29T12:50:36.161+0530[0m] {[34mscheduler_job_runner.py:[0m1598} INFO[0m - Adopting or resetting orphaned tasks for active dag runs[0m
+[[34m2025-12-29T12:55:36.330+0530[0m] {[34mscheduler_job_runner.py:[0m1598} INFO[0m - Adopting or resetting orphaned tasks for active dag runs[0m
+[[34m2025-12-29T13:00:04.468+0530[0m] {[34mscheduler_job_runner.py:[0m414} INFO[0m - 1 tasks up for execution:
+	<TaskInstance: integrate_pipeline.harmonize_and_clean scheduled__2025-12-29T07:00:00+00:00 [scheduled]>[0m
+[[34m2025-12-29T13:00:04.469+0530[0m] {[34mscheduler_job_runner.py:[0m477} INFO[0m - DAG integrate_pipeline has 0/16 running and queued tasks[0m
+[[34m2025-12-29T13:00:04.469+0530[0m] {[34mscheduler_job_runner.py:[0m593} INFO[0m - Setting the following tasks to queued state:
+	<TaskInstance: integrate_pipeline.harmonize_and_clean scheduled__2025-12-29T07:00:00+00:00 [scheduled]>[0m
+[[34m2025-12-29T13:00:04.470+0530[0m] {[34mtaskinstance.py:[0m1441} WARNING[0m - cannot record scheduled_duration for task harmonize_and_clean because previous state change time has not been saved[0m
+[[34m2025-12-29T13:00:04.471+0530[0m] {[34mscheduler_job_runner.py:[0m636} INFO[0m - Sending TaskInstanceKey(dag_id='integrate_pipeline', task_id='harmonize_and_clean', run_id='scheduled__2025-12-29T07:00:00+00:00', try_number=1, map_index=-1) to executor with priority 1 and queue default[0m
+[[34m2025-12-29T13:00:04.472+0530[0m] {[34mbase_executor.py:[0m144} INFO[0m - Adding to queue: ['airflow', 'tasks', 'run', 'integrate_pipeline', 'harmonize_and_clean', 'scheduled__2025-12-29T07:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/integrate_dag.py'][0m
+[[34m2025-12-29T13:00:04.477+0530[0m] {[34msequential_executor.py:[0m74} INFO[0m - Executing command: ['airflow', 'tasks', 'run', 'integrate_pipeline', 'harmonize_and_clean', 'scheduled__2025-12-29T07:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/integrate_dag.py'][0m
+[[34m2025-12-29T13:00:05.479+0530[0m] {[34mdagbag.py:[0m536} INFO[0m - Filling up the DagBag from /root/airflow_project/dags/integrate_dag.py[0m
+[[34m2025-12-29T13:00:05.969+0530[0m] {[34mexample_kubernetes_executor.py:[0m38} WARNING[0m - The example_kubernetes_executor example DAG requires the kubernetes provider. Please install it with: pip install apache-airflow[cncf.kubernetes][0m
+[[34m2025-12-29T13:00:06.138+0530[0m] {[34mexample_local_kubernetes_executor.py:[0m39} WARNING[0m - Could not import DAGs in example_local_kubernetes_executor.py[0m
+Traceback (most recent call last):
+  File "/root/airflow_project/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 37, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[[34m2025-12-29T13:00:06.138+0530[0m] {[34mexample_local_kubernetes_executor.py:[0m40} WARNING[0m - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes][0m
+Changing /root/airflow_project/logs/dag_id=integrate_pipeline/run_id=scheduled__2025-12-29T07:00:00+00:00/task_id=harmonize_and_clean permission to 509
+[[34m2025-12-29T13:00:06.312+0530[0m] {[34mtask_command.py:[0m416} INFO[0m - Running <TaskInstance: integrate_pipeline.harmonize_and_clean scheduled__2025-12-29T07:00:00+00:00 [queued]> on host DESKTOP-APEEPOD.localdomain[0m
+[[34m2025-12-29T13:00:09.999+0530[0m] {[34mscheduler_job_runner.py:[0m686} INFO[0m - Received executor event with state success for task instance TaskInstanceKey(dag_id='integrate_pipeline', task_id='harmonize_and_clean', run_id='scheduled__2025-12-29T07:00:00+00:00', try_number=1, map_index=-1)[0m
+[[34m2025-12-29T13:00:10.003+0530[0m] {[34mscheduler_job_runner.py:[0m723} INFO[0m - TaskInstance Finished: dag_id=integrate_pipeline, task_id=harmonize_and_clean, run_id=scheduled__2025-12-29T07:00:00+00:00, map_index=-1, run_start_date=2025-12-29 07:30:06.371504+00:00, run_end_date=2025-12-29 07:30:06.600690+00:00, run_duration=0.229186, state=failed, executor_state=success, try_number=1, max_tries=0, job_id=586, pool=default_pool, queue=default, priority_weight=1, operator=PythonOperator, queued_dttm=2025-12-29 07:30:04.469990+00:00, queued_by_job_id=582, pid=25892[0m
+[[34m2025-12-29T13:00:10.656+0530[0m] {[34mdagrun.py:[0m632} ERROR[0m - Marking run <DagRun integrate_pipeline @ 2025-12-29 07:00:00+00:00: scheduled__2025-12-29T07:00:00+00:00, state:running, queued_at: 2025-12-29 07:30:01.666062+00:00. externally triggered: False> failed[0m
+[[34m2025-12-29T13:00:10.657+0530[0m] {[34mdagrun.py:[0m704} INFO[0m - DagRun Finished: dag_id=integrate_pipeline, execution_date=2025-12-29 07:00:00+00:00, run_id=scheduled__2025-12-29T07:00:00+00:00, run_start_date=2025-12-29 07:30:01.690088+00:00, run_end_date=2025-12-29 07:30:10.656714+00:00, run_duration=8.966626, state=failed, external_trigger=False, run_type=scheduled, data_interval_start=2025-12-29 07:00:00+00:00, data_interval_end=2025-12-29 07:30:00+00:00, dag_hash=761c596e0cbc8a9ca7395bb3838df86e[0m
+[[34m2025-12-29T13:00:10.663+0530[0m] {[34mdag.py:[0m3722} INFO[0m - Setting next_dagrun for integrate_pipeline to 2025-12-29T07:30:00+00:00, run_after=2025-12-29T08:00:00+00:00[0m
+[[34m2025-12-29T13:00:36.505+0530[0m] {[34mscheduler_job_runner.py:[0m1598} INFO[0m - Adopting or resetting orphaned tasks for active dag runs[0m
+[[34m2025-12-29T13:05:36.570+0530[0m] {[34mscheduler_job_runner.py:[0m1598} INFO[0m - Adopting or resetting orphaned tasks for active dag runs[0m
+[[34m2025-12-29T13:10:36.776+0530[0m] {[34mscheduler_job_runner.py:[0m1598} INFO[0m - Adopting or resetting orphaned tasks for active dag runs[0m
+[[34m2025-12-29T13:15:36.944+0530[0m] {[34mscheduler_job_runner.py:[0m1598} INFO[0m - Adopting or resetting orphaned tasks for active dag runs[0m
+[[34m2025-12-29T13:20:37.124+0530[0m] {[34mscheduler_job_runner.py:[0m1598} INFO[0m - Adopting or resetting orphaned tasks for active dag runs[0m
+[[34m2025-12-29T13:25:37.307+0530[0m] {[34mscheduler_job_runner.py:[0m1598} INFO[0m - Adopting or resetting orphaned tasks for active dag runs[0m
+[[34m2025-12-29T13:30:01.215+0530[0m] {[34mdag.py:[0m3722} INFO[0m - Setting next_dagrun for integrate_pipeline to 2025-12-29T08:00:00+00:00, run_after=2025-12-29T08:30:00+00:00[0m
+[[34m2025-12-29T13:30:01.255+0530[0m] {[34mscheduler_job_runner.py:[0m414} INFO[0m - 1 tasks up for execution:
+	<TaskInstance: integrate_pipeline.extract_and_concat scheduled__2025-12-29T07:30:00+00:00 [scheduled]>[0m
+[[34m2025-12-29T13:30:01.255+0530[0m] {[34mscheduler_job_runner.py:[0m477} INFO[0m - DAG integrate_pipeline has 0/16 running and queued tasks[0m
+[[34m2025-12-29T13:30:01.255+0530[0m] {[34mscheduler_job_runner.py:[0m593} INFO[0m - Setting the following tasks to queued state:
+	<TaskInstance: integrate_pipeline.extract_and_concat scheduled__2025-12-29T07:30:00+00:00 [scheduled]>[0m
+[[34m2025-12-29T13:30:01.256+0530[0m] {[34mtaskinstance.py:[0m1441} WARNING[0m - cannot record scheduled_duration for task extract_and_concat because previous state change time has not been saved[0m
+[[34m2025-12-29T13:30:01.257+0530[0m] {[34mscheduler_job_runner.py:[0m636} INFO[0m - Sending TaskInstanceKey(dag_id='integrate_pipeline', task_id='extract_and_concat', run_id='scheduled__2025-12-29T07:30:00+00:00', try_number=1, map_index=-1) to executor with priority 2 and queue default[0m
+[[34m2025-12-29T13:30:01.257+0530[0m] {[34mbase_executor.py:[0m144} INFO[0m - Adding to queue: ['airflow', 'tasks', 'run', 'integrate_pipeline', 'extract_and_concat', 'scheduled__2025-12-29T07:30:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/integrate_dag.py'][0m
+[[34m2025-12-29T13:30:01.263+0530[0m] {[34msequential_executor.py:[0m74} INFO[0m - Executing command: ['airflow', 'tasks', 'run', 'integrate_pipeline', 'extract_and_concat', 'scheduled__2025-12-29T07:30:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/integrate_dag.py'][0m
+[[34m2025-12-29T13:30:02.097+0530[0m] {[34mdagbag.py:[0m536} INFO[0m - Filling up the DagBag from /root/airflow_project/dags/integrate_dag.py[0m
+[[34m2025-12-29T13:30:02.509+0530[0m] {[34mexample_kubernetes_executor.py:[0m38} WARNING[0m - The example_kubernetes_executor example DAG requires the kubernetes provider. Please install it with: pip install apache-airflow[cncf.kubernetes][0m
+[[34m2025-12-29T13:30:02.649+0530[0m] {[34mexample_local_kubernetes_executor.py:[0m39} WARNING[0m - Could not import DAGs in example_local_kubernetes_executor.py[0m
+Traceback (most recent call last):
+  File "/root/airflow_project/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 37, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[[34m2025-12-29T13:30:02.649+0530[0m] {[34mexample_local_kubernetes_executor.py:[0m40} WARNING[0m - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes][0m
+Changing /root/airflow_project/logs/dag_id=integrate_pipeline/run_id=scheduled__2025-12-29T07:30:00+00:00/task_id=extract_and_concat permission to 509
+[[34m2025-12-29T13:30:02.791+0530[0m] {[34mtask_command.py:[0m416} INFO[0m - Running <TaskInstance: integrate_pipeline.extract_and_concat scheduled__2025-12-29T07:30:00+00:00 [queued]> on host DESKTOP-APEEPOD.localdomain[0m
+[[34m2025-12-29T13:30:03.400+0530[0m] {[34mscheduler_job_runner.py:[0m686} INFO[0m - Received executor event with state success for task instance TaskInstanceKey(dag_id='integrate_pipeline', task_id='extract_and_concat', run_id='scheduled__2025-12-29T07:30:00+00:00', try_number=1, map_index=-1)[0m
+[[34m2025-12-29T13:30:03.404+0530[0m] {[34mscheduler_job_runner.py:[0m723} INFO[0m - TaskInstance Finished: dag_id=integrate_pipeline, task_id=extract_and_concat, run_id=scheduled__2025-12-29T07:30:00+00:00, map_index=-1, run_start_date=2025-12-29 08:00:02.839913+00:00, run_end_date=2025-12-29 08:00:02.998415+00:00, run_duration=0.158502, state=success, executor_state=success, try_number=1, max_tries=0, job_id=587, pool=default_pool, queue=default, priority_weight=2, operator=PythonOperator, queued_dttm=2025-12-29 08:00:01.255861+00:00, queued_by_job_id=582, pid=445[0m
+[[34m2025-12-29T13:30:03.707+0530[0m] {[34mscheduler_job_runner.py:[0m414} INFO[0m - 1 tasks up for execution:
+	<TaskInstance: integrate_pipeline.harmonize_and_clean scheduled__2025-12-29T07:30:00+00:00 [scheduled]>[0m
+[[34m2025-12-29T13:30:03.708+0530[0m] {[34mscheduler_job_runner.py:[0m477} INFO[0m - DAG integrate_pipeline has 0/16 running and queued tasks[0m
+[[34m2025-12-29T13:30:03.708+0530[0m] {[34mscheduler_job_runner.py:[0m593} INFO[0m - Setting the following tasks to queued state:
+	<TaskInstance: integrate_pipeline.harmonize_and_clean scheduled__2025-12-29T07:30:00+00:00 [scheduled]>[0m
+[[34m2025-12-29T13:30:03.713+0530[0m] {[34mtaskinstance.py:[0m1441} WARNING[0m - cannot record scheduled_duration for task harmonize_and_clean because previous state change time has not been saved[0m
+[[34m2025-12-29T13:30:03.714+0530[0m] {[34mscheduler_job_runner.py:[0m636} INFO[0m - Sending TaskInstanceKey(dag_id='integrate_pipeline', task_id='harmonize_and_clean', run_id='scheduled__2025-12-29T07:30:00+00:00', try_number=1, map_index=-1) to executor with priority 1 and queue default[0m
+[[34m2025-12-29T13:30:03.714+0530[0m] {[34mbase_executor.py:[0m144} INFO[0m - Adding to queue: ['airflow', 'tasks', 'run', 'integrate_pipeline', 'harmonize_and_clean', 'scheduled__2025-12-29T07:30:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/integrate_dag.py'][0m
+[[34m2025-12-29T13:30:03.719+0530[0m] {[34msequential_executor.py:[0m74} INFO[0m - Executing command: ['airflow', 'tasks', 'run', 'integrate_pipeline', 'harmonize_and_clean', 'scheduled__2025-12-29T07:30:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/integrate_dag.py'][0m
+[[34m2025-12-29T13:30:04.518+0530[0m] {[34mdagbag.py:[0m536} INFO[0m - Filling up the DagBag from /root/airflow_project/dags/integrate_dag.py[0m
+[[34m2025-12-29T13:30:04.930+0530[0m] {[34mexample_kubernetes_executor.py:[0m38} WARNING[0m - The example_kubernetes_executor example DAG requires the kubernetes provider. Please install it with: pip install apache-airflow[cncf.kubernetes][0m
+[[34m2025-12-29T13:30:05.074+0530[0m] {[34mexample_local_kubernetes_executor.py:[0m39} WARNING[0m - Could not import DAGs in example_local_kubernetes_executor.py[0m
+Traceback (most recent call last):
+  File "/root/airflow_project/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 37, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[[34m2025-12-29T13:30:05.074+0530[0m] {[34mexample_local_kubernetes_executor.py:[0m40} WARNING[0m - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes][0m
+Changing /root/airflow_project/logs/dag_id=integrate_pipeline/run_id=scheduled__2025-12-29T07:30:00+00:00/task_id=harmonize_and_clean permission to 509
+[[34m2025-12-29T13:30:05.227+0530[0m] {[34mtask_command.py:[0m416} INFO[0m - Running <TaskInstance: integrate_pipeline.harmonize_and_clean scheduled__2025-12-29T07:30:00+00:00 [queued]> on host DESKTOP-APEEPOD.localdomain[0m
+[[34m2025-12-29T13:30:08.829+0530[0m] {[34mscheduler_job_runner.py:[0m686} INFO[0m - Received executor event with state success for task instance TaskInstanceKey(dag_id='integrate_pipeline', task_id='harmonize_and_clean', run_id='scheduled__2025-12-29T07:30:00+00:00', try_number=1, map_index=-1)[0m
+[[34m2025-12-29T13:30:08.832+0530[0m] {[34mscheduler_job_runner.py:[0m723} INFO[0m - TaskInstance Finished: dag_id=integrate_pipeline, task_id=harmonize_and_clean, run_id=scheduled__2025-12-29T07:30:00+00:00, map_index=-1, run_start_date=2025-12-29 08:00:05.274928+00:00, run_end_date=2025-12-29 08:00:05.481771+00:00, run_duration=0.206843, state=failed, executor_state=success, try_number=1, max_tries=0, job_id=588, pool=default_pool, queue=default, priority_weight=1, operator=PythonOperator, queued_dttm=2025-12-29 08:00:03.712899+00:00, queued_by_job_id=582, pid=465[0m
+[[34m2025-12-29T13:30:37.344+0530[0m] {[34mscheduler_job_runner.py:[0m1598} INFO[0m - Adopting or resetting orphaned tasks for active dag runs[0m
+[[34m2025-12-29T13:35:37.527+0530[0m] {[34mscheduler_job_runner.py:[0m1598} INFO[0m - Adopting or resetting orphaned tasks for active dag runs[0m
+[[34m2025-12-29T13:40:37.680+0530[0m] {[34mscheduler_job_runner.py:[0m1598} INFO[0m - Adopting or resetting orphaned tasks for active dag runs[0m
+[[34m2025-12-29T13:45:37.866+0530[0m] {[34mscheduler_job_runner.py:[0m1598} INFO[0m - Adopting or resetting orphaned tasks for active dag runs[0m
+[[34m2025-12-29T13:50:38.055+0530[0m] {[34mscheduler_job_runner.py:[0m1598} INFO[0m - Adopting or resetting orphaned tasks for active dag runs[0m
+[[34m2025-12-29T13:55:38.234+0530[0m] {[34mscheduler_job_runner.py:[0m1598} INFO[0m - Adopting or resetting orphaned tasks for active dag runs[0m
+[[34m2025-12-29T14:00:01.312+0530[0m] {[34mdag.py:[0m3722} INFO[0m - Setting next_dagrun for integrate_pipeline to 2025-12-29T08:30:00+00:00, run_after=2025-12-29T09:00:00+00:00[0m
+[[34m2025-12-29T14:00:01.356+0530[0m] {[34mscheduler_job_runner.py:[0m414} INFO[0m - 1 tasks up for execution:
+	<TaskInstance: integrate_pipeline.extract_and_concat scheduled__2025-12-29T08:00:00+00:00 [scheduled]>[0m
+[[34m2025-12-29T14:00:01.356+0530[0m] {[34mscheduler_job_runner.py:[0m477} INFO[0m - DAG integrate_pipeline has 0/16 running and queued tasks[0m
+[[34m2025-12-29T14:00:01.356+0530[0m] {[34mscheduler_job_runner.py:[0m593} INFO[0m - Setting the following tasks to queued state:
+	<TaskInstance: integrate_pipeline.extract_and_concat scheduled__2025-12-29T08:00:00+00:00 [scheduled]>[0m
+[[34m2025-12-29T14:00:01.358+0530[0m] {[34mtaskinstance.py:[0m1441} WARNING[0m - cannot record scheduled_duration for task extract_and_concat because previous state change time has not been saved[0m
+[[34m2025-12-29T14:00:01.359+0530[0m] {[34mscheduler_job_runner.py:[0m636} INFO[0m - Sending TaskInstanceKey(dag_id='integrate_pipeline', task_id='extract_and_concat', run_id='scheduled__2025-12-29T08:00:00+00:00', try_number=1, map_index=-1) to executor with priority 2 and queue default[0m
+[[34m2025-12-29T14:00:01.359+0530[0m] {[34mbase_executor.py:[0m144} INFO[0m - Adding to queue: ['airflow', 'tasks', 'run', 'integrate_pipeline', 'extract_and_concat', 'scheduled__2025-12-29T08:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/integrate_dag.py'][0m
+[[34m2025-12-29T14:00:01.366+0530[0m] {[34msequential_executor.py:[0m74} INFO[0m - Executing command: ['airflow', 'tasks', 'run', 'integrate_pipeline', 'extract_and_concat', 'scheduled__2025-12-29T08:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/integrate_dag.py'][0m
+[[34m2025-12-29T14:00:02.227+0530[0m] {[34mdagbag.py:[0m536} INFO[0m - Filling up the DagBag from /root/airflow_project/dags/integrate_dag.py[0m
+[[34m2025-12-29T14:00:02.629+0530[0m] {[34mexample_kubernetes_executor.py:[0m38} WARNING[0m - The example_kubernetes_executor example DAG requires the kubernetes provider. Please install it with: pip install apache-airflow[cncf.kubernetes][0m
+[[34m2025-12-29T14:00:02.777+0530[0m] {[34mexample_local_kubernetes_executor.py:[0m39} WARNING[0m - Could not import DAGs in example_local_kubernetes_executor.py[0m
+Traceback (most recent call last):
+  File "/root/airflow_project/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 37, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[[34m2025-12-29T14:00:02.778+0530[0m] {[34mexample_local_kubernetes_executor.py:[0m40} WARNING[0m - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes][0m
+Changing /root/airflow_project/logs/dag_id=integrate_pipeline/run_id=scheduled__2025-12-29T08:00:00+00:00/task_id=extract_and_concat permission to 509
+[[34m2025-12-29T14:00:02.923+0530[0m] {[34mtask_command.py:[0m416} INFO[0m - Running <TaskInstance: integrate_pipeline.extract_and_concat scheduled__2025-12-29T08:00:00+00:00 [queued]> on host DESKTOP-APEEPOD.localdomain[0m
+[[34m2025-12-29T14:00:03.499+0530[0m] {[34mscheduler_job_runner.py:[0m686} INFO[0m - Received executor event with state success for task instance TaskInstanceKey(dag_id='integrate_pipeline', task_id='extract_and_concat', run_id='scheduled__2025-12-29T08:00:00+00:00', try_number=1, map_index=-1)[0m
+[[34m2025-12-29T14:00:03.502+0530[0m] {[34mscheduler_job_runner.py:[0m723} INFO[0m - TaskInstance Finished: dag_id=integrate_pipeline, task_id=extract_and_concat, run_id=scheduled__2025-12-29T08:00:00+00:00, map_index=-1, run_start_date=2025-12-29 08:30:02.966993+00:00, run_end_date=2025-12-29 08:30:03.122834+00:00, run_duration=0.155841, state=success, executor_state=success, try_number=1, max_tries=0, job_id=589, pool=default_pool, queue=default, priority_weight=2, operator=PythonOperator, queued_dttm=2025-12-29 08:30:01.357304+00:00, queued_by_job_id=582, pid=7597[0m
+[[34m2025-12-29T14:00:03.646+0530[0m] {[34mscheduler_job_runner.py:[0m414} INFO[0m - 1 tasks up for execution:
+	<TaskInstance: integrate_pipeline.harmonize_and_clean scheduled__2025-12-29T08:00:00+00:00 [scheduled]>[0m
+[[34m2025-12-29T14:00:03.646+0530[0m] {[34mscheduler_job_runner.py:[0m477} INFO[0m - DAG integrate_pipeline has 0/16 running and queued tasks[0m
+[[34m2025-12-29T14:00:03.646+0530[0m] {[34mscheduler_job_runner.py:[0m593} INFO[0m - Setting the following tasks to queued state:
+	<TaskInstance: integrate_pipeline.harmonize_and_clean scheduled__2025-12-29T08:00:00+00:00 [scheduled]>[0m
+[[34m2025-12-29T14:00:03.647+0530[0m] {[34mtaskinstance.py:[0m1441} WARNING[0m - cannot record scheduled_duration for task harmonize_and_clean because previous state change time has not been saved[0m
+[[34m2025-12-29T14:00:03.647+0530[0m] {[34mscheduler_job_runner.py:[0m636} INFO[0m - Sending TaskInstanceKey(dag_id='integrate_pipeline', task_id='harmonize_and_clean', run_id='scheduled__2025-12-29T08:00:00+00:00', try_number=1, map_index=-1) to executor with priority 1 and queue default[0m
+[[34m2025-12-29T14:00:03.647+0530[0m] {[34mbase_executor.py:[0m144} INFO[0m - Adding to queue: ['airflow', 'tasks', 'run', 'integrate_pipeline', 'harmonize_and_clean', 'scheduled__2025-12-29T08:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/integrate_dag.py'][0m
+[[34m2025-12-29T14:00:03.653+0530[0m] {[34msequential_executor.py:[0m74} INFO[0m - Executing command: ['airflow', 'tasks', 'run', 'integrate_pipeline', 'harmonize_and_clean', 'scheduled__2025-12-29T08:00:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/integrate_dag.py'][0m
+[[34m2025-12-29T14:00:04.427+0530[0m] {[34mdagbag.py:[0m536} INFO[0m - Filling up the DagBag from /root/airflow_project/dags/integrate_dag.py[0m
+[[34m2025-12-29T14:00:04.835+0530[0m] {[34mexample_kubernetes_executor.py:[0m38} WARNING[0m - The example_kubernetes_executor example DAG requires the kubernetes provider. Please install it with: pip install apache-airflow[cncf.kubernetes][0m
+[[34m2025-12-29T14:00:04.970+0530[0m] {[34mexample_local_kubernetes_executor.py:[0m39} WARNING[0m - Could not import DAGs in example_local_kubernetes_executor.py[0m
+Traceback (most recent call last):
+  File "/root/airflow_project/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 37, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[[34m2025-12-29T14:00:04.971+0530[0m] {[34mexample_local_kubernetes_executor.py:[0m40} WARNING[0m - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes][0m
+Changing /root/airflow_project/logs/dag_id=integrate_pipeline/run_id=scheduled__2025-12-29T08:00:00+00:00/task_id=harmonize_and_clean permission to 509
+[[34m2025-12-29T14:00:05.110+0530[0m] {[34mtask_command.py:[0m416} INFO[0m - Running <TaskInstance: integrate_pipeline.harmonize_and_clean scheduled__2025-12-29T08:00:00+00:00 [queued]> on host DESKTOP-APEEPOD.localdomain[0m
+[[34m2025-12-29T14:00:05.741+0530[0m] {[34mscheduler_job_runner.py:[0m686} INFO[0m - Received executor event with state success for task instance TaskInstanceKey(dag_id='integrate_pipeline', task_id='harmonize_and_clean', run_id='scheduled__2025-12-29T08:00:00+00:00', try_number=1, map_index=-1)[0m
+[[34m2025-12-29T14:00:05.744+0530[0m] {[34mscheduler_job_runner.py:[0m723} INFO[0m - TaskInstance Finished: dag_id=integrate_pipeline, task_id=harmonize_and_clean, run_id=scheduled__2025-12-29T08:00:00+00:00, map_index=-1, run_start_date=2025-12-29 08:30:05.158957+00:00, run_end_date=2025-12-29 08:30:05.368831+00:00, run_duration=0.209874, state=success, executor_state=success, try_number=1, max_tries=0, job_id=590, pool=default_pool, queue=default, priority_weight=1, operator=PythonOperator, queued_dttm=2025-12-29 08:30:03.646889+00:00, queued_by_job_id=582, pid=7609[0m
+[[34m2025-12-29T14:00:38.500+0530[0m] {[34mscheduler_job_runner.py:[0m1598} INFO[0m - Adopting or resetting orphaned tasks for active dag runs[0m
+[[34m2025-12-29T14:05:38.600+0530[0m] {[34mscheduler_job_runner.py:[0m1598} INFO[0m - Adopting or resetting orphaned tasks for active dag runs[0m
+[[34m2025-12-29T14:10:38.910+0530[0m] {[34mscheduler_job_runner.py:[0m1598} INFO[0m - Adopting or resetting orphaned tasks for active dag runs[0m
+[[34m2025-12-29T14:15:39.237+0530[0m] {[34mscheduler_job_runner.py:[0m1598} INFO[0m - Adopting or resetting orphaned tasks for active dag runs[0m
+[[34m2025-12-29T14:20:39.451+0530[0m] {[34mscheduler_job_runner.py:[0m1598} INFO[0m - Adopting or resetting orphaned tasks for active dag runs[0m
+[[34m2025-12-29T14:25:39.942+0530[0m] {[34mscheduler_job_runner.py:[0m1598} INFO[0m - Adopting or resetting orphaned tasks for active dag runs[0m
+[[34m2025-12-29T14:30:04.300+0530[0m] {[34mscheduler_job_runner.py:[0m414} INFO[0m - 1 tasks up for execution:
+	<TaskInstance: integrate_pipeline.harmonize_and_clean scheduled__2025-12-29T08:30:00+00:00 [scheduled]>[0m
+[[34m2025-12-29T14:30:04.301+0530[0m] {[34mscheduler_job_runner.py:[0m477} INFO[0m - DAG integrate_pipeline has 0/16 running and queued tasks[0m
+[[34m2025-12-29T14:30:04.301+0530[0m] {[34mscheduler_job_runner.py:[0m593} INFO[0m - Setting the following tasks to queued state:
+	<TaskInstance: integrate_pipeline.harmonize_and_clean scheduled__2025-12-29T08:30:00+00:00 [scheduled]>[0m
+[[34m2025-12-29T14:30:04.303+0530[0m] {[34mtaskinstance.py:[0m1441} WARNING[0m - cannot record scheduled_duration for task harmonize_and_clean because previous state change time has not been saved[0m
+[[34m2025-12-29T14:30:04.303+0530[0m] {[34mscheduler_job_runner.py:[0m636} INFO[0m - Sending TaskInstanceKey(dag_id='integrate_pipeline', task_id='harmonize_and_clean', run_id='scheduled__2025-12-29T08:30:00+00:00', try_number=1, map_index=-1) to executor with priority 1 and queue default[0m
+[[34m2025-12-29T14:30:04.304+0530[0m] {[34mbase_executor.py:[0m144} INFO[0m - Adding to queue: ['airflow', 'tasks', 'run', 'integrate_pipeline', 'harmonize_and_clean', 'scheduled__2025-12-29T08:30:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/integrate_dag.py'][0m
+[[34m2025-12-29T14:30:04.311+0530[0m] {[34msequential_executor.py:[0m74} INFO[0m - Executing command: ['airflow', 'tasks', 'run', 'integrate_pipeline', 'harmonize_and_clean', 'scheduled__2025-12-29T08:30:00+00:00', '--local', '--subdir', 'DAGS_FOLDER/integrate_dag.py'][0m
+[[34m2025-12-29T14:30:05.304+0530[0m] {[34mdagbag.py:[0m536} INFO[0m - Filling up the DagBag from /root/airflow_project/dags/integrate_dag.py[0m
+[[34m2025-12-29T14:30:05.793+0530[0m] {[34mexample_kubernetes_executor.py:[0m38} WARNING[0m - The example_kubernetes_executor example DAG requires the kubernetes provider. Please install it with: pip install apache-airflow[cncf.kubernetes][0m
+[[34m2025-12-29T14:30:05.952+0530[0m] {[34mexample_local_kubernetes_executor.py:[0m39} WARNING[0m - Could not import DAGs in example_local_kubernetes_executor.py[0m
+Traceback (most recent call last):
+  File "/root/airflow_project/venv/lib/python3.10/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 37, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[[34m2025-12-29T14:30:05.953+0530[0m] {[34mexample_local_kubernetes_executor.py:[0m40} WARNING[0m - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes][0m
+Changing /root/airflow_project/logs/dag_id=integrate_pipeline/run_id=scheduled__2025-12-29T08:30:00+00:00/task_id=harmonize_and_clean permission to 509
+[[34m2025-12-29T14:30:06.118+0530[0m] {[34mtask_command.py:[0m416} INFO[0m - Running <TaskInstance: integrate_pipeline.harmonize_and_clean scheduled__2025-12-29T08:30:00+00:00 [queued]> on host DESKTOP-APEEPOD.localdomain[0m
+[[34m2025-12-29T14:30:06.979+0530[0m] {[34mscheduler_job_runner.py:[0m686} INFO[0m - Received executor event with state success for task instance TaskInstanceKey(dag_id='integrate_pipeline', task_id='harmonize_and_clean', run_id='scheduled__2025-12-29T08:30:00+00:00', try_number=1, map_index=-1)[0m
+[[34m2025-12-29T14:30:06.984+0530[0m] {[34mscheduler_job_runner.py:[0m723} INFO[0m - TaskInstance Finished: dag_id=integrate_pipeline, task_id=harmonize_and_clean, run_id=scheduled__2025-12-29T08:30:00+00:00, map_index=-1, run_start_date=2025-12-29 09:00:06.168661+00:00, run_end_date=2025-12-29 09:00:06.468110+00:00, run_duration=0.299449, state=success, executor_state=success, try_number=1, max_tries=0, job_id=592, pool=default_pool, queue=default, priority_weight=1, operator=PythonOperator, queued_dttm=2025-12-29 09:00:04.302036+00:00, queued_by_job_id=582, pid=14363[0m
+[[34m2025-12-29T14:30:40.218+0530[0m] {[34mscheduler_job_runner.py:[0m1598} INFO[0m - Adopting or resetting orphaned tasks for active dag runs[0m
+[[34m2025-12-29T14:35:40.442+0530[0m] {[34mscheduler_job_runner.py:[0m1598} INFO[0m - Adopting or resetting orphaned tasks for active dag runs[0m
+[[34m2025-12-29T14:40:41.261+0530[0m] {[34mscheduler_job_runner.py:[0m1598} INFO[0m - Adopting or resetting orphaned tasks for active dag runs[0m
